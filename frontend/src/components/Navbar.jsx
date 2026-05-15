@@ -87,8 +87,11 @@ const Navbar = () => {
           <div className="flex justify-between items-center h-16 lg:h-20">
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center">
-              <Link to="/" className="text-3xl font-black tracking-tighter text-slate-900 group">
-                Laman<span className="text-primary-500 group-hover:text-primary-600 transition-colors">.</span>
+              <Link to="/" className="flex items-center space-x-3 group">
+                <img src="/logo.png" alt="Laman Store" className="h-10 w-auto group-hover:scale-110 transition-transform" />
+                <span className="text-2xl font-black tracking-tighter text-slate-900">
+                  Laman<span className="text-primary-500 group-hover:text-primary-600 transition-colors">.</span>
+                </span>
               </Link>
             </div>
 
